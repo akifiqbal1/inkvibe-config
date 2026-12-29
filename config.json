@@ -1,0 +1,14 @@
+{
+  "latestVersion": "3.29.2",
+  "latestVersionCode": 329310,
+  "url": null,
+  "releaseNotes": [
+    "Added Google Play Billing direct donations alongside UPI & PayPal",
+    "Fixed Icon Generator Shape + Invert crash on edge-to-edge icons",
+    "Clean Play Store build with minSdk 24"
+  ],
+  "disableRequest": {
+    "below": 0,
+    "on": ""
+  }
+}

@@ -1,11 +1,13 @@
 {
-  "latestVersion": "3.29.2",
-  "latestVersionCode": 329310,
+  "latestVersion": "3.29.3",
+  "latestVersionCode": 329320,
   "url": null,
   "releaseNotes": [
+    "Fixed Glide crash when switching color filters in Icons tab",
+    "Fixed Shape + Invert bounds crash in Missing Icon Generator",
     "Added Google Play Billing direct donations alongside UPI & PayPal",
-    "Fixed Icon Generator Shape + Invert crash on edge-to-edge icons",
-    "Clean Play Store build with minSdk 24"
+    "Added Play-only anti-piracy protection (installer check & LVL)",
+    "Integrated Firebase Analytics"
   ],
   "disableRequest": {
     "below": 0,
